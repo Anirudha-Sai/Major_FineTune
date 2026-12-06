@@ -11,7 +11,7 @@ parser = argparse.ArgumentParser(description="Plot metrics from a LeNet-5 from-s
 parser.add_argument(
     "experiment",
     nargs="?",
-    default="Veda_LeNet5_Gallbladder_FromScratch",
+    default="Hindu_LeNet5_Gallbladder_FromScratch",
     help="Experiment folder name",
 )
 args = parser.parse_args()
