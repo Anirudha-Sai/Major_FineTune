@@ -1,0 +1,11 @@
+display
+openpyxl
+numpy
+pandas
+Pillow
+tqdm
+torch
+torchvision
+scikit-learn
+matplotlib
+seaborn
