@@ -76,12 +76,12 @@ METADATA_PATH = Path("Major Dataset /metadata_72_8_20 Hindu.xlsx")
 # Leave as None to try the current working directory and metadata-file directory.
 IMAGE_ROOT: Optional[Path] = None
 
-OUTPUT_DIR = Path("Hindu_HRFang_LeNet5_Gallbladder_FromScratch")
+OUTPUT_DIR = Path("Hindu_LeNet5_Gallbladder_FromScratch")
 
 IMAGE_SIZE = 32
 NUM_CLASSES = 9
-BATCH_SIZE = 256
-NUM_WORKERS = 2
+BATCH_SIZE = 32
+NUM_WORKERS = 0
 
 # HR Fang repository training defaults
 NUM_EPOCHS = 50
